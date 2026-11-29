@@ -1,6 +1,22 @@
 {
-  "lastUpdated": "2026-11-28T09:00:00Z",
+  "lastUpdated": "2026-11-29T09:00:00Z",
   "listings": {
+    "104": {
+      "id": "104",
+      "address": "332 Costanera Rd",
+      "neighborhood": "Islands of Cocoplum, Coral Gables",
+      "lat": 25.712,
+      "lng": -80.252,
+      "price_usd": 12500000,
+      "beds": 5,
+      "baths": 6,
+      "sqft": 5765,
+      "waterfront_type": "canal (100ft frontage, 70ft dock, Casuarina/Gables Estates waterway)",
+      "days_on_market": 0,
+      "url": "https://www.compass.com/homedetails/332-Costanera-Rd-Miami-FL-33143/1CDE2F_pid/",
+      "notes": "MLS #A12109645. $12.5M ($2,169/sf). Elegant French-style waterfront estate in guard-gated Islands of Cocoplum. Circular paver drive, flat tile roof, impact windows/doors, high cove ceilings. Formal living room w/ fireplace, wood-paneled office, formal dining, kitchen updated 2022 w/ all-new Miele appliances, full staff quarters, elevator. 4BR/3BA upstairs plus downstairs recreation area w/ additional bath (listing shows 5BR/6BA total incl. flex space). Summer kitchen, cabana bath, pergola, 70ft dock on ~100ft of water on the Casuarina/Gables Estates waterway. Compass Coming Soon as of late Oct, now live via Compass.",
+      "date_added": "2026-11-29"
+    },
     "103": {
       "id": "103",
       "address": "215 Costanera Road",
