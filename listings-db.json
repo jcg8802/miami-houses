@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T09:00:00Z",
+  "lastUpdated": "2026-12-01T09:00:00Z",
   "listings": {
     "107": {
       "id": "107",
@@ -117,8 +117,8 @@
       "id": "100",
       "address": "1025 Belle Meade Island Dr",
       "neighborhood": "Belle Meade Island, Upper East Side, Miami",
-      "lat": 25.8270,
-      "lng": -80.1830,
+      "lat": 25.827,
+      "lng": -80.183,
       "price_usd": 7000000,
       "beds": 5,
       "baths": 4,
@@ -1616,6 +1616,70 @@
       "url": "https://www.compass.com/homedetails/1130-Lugo-Ave-Coral-Gables-FL-33156/1DNUJ2_pid/",
       "notes": "MLS #A11919339. $5.4-5.5M ($1,853/sf). Georgian Contemporary revival, 4BR/3.5BA, 2,968 sf, built 1966, renovated. NO FIXED BRIDGES TO BAY -- 100ft canal frontage, private dock, boatlift. Listed since Nov 25, 2025 (long DOM ~367 days), previously overlooked in prior scans -- genuinely qualifying inventory in gated Gables by the Sea.",
       "date_added": "2026-11-26"
+    },
+    "108": {
+      "id": "108",
+      "address": "1161 Stillwater Dr",
+      "neighborhood": "Biscayne Point (Stillwater Island), Miami Beach",
+      "lat": 25.8692,
+      "lng": -80.1312,
+      "price_usd": 7295000,
+      "beds": 4,
+      "baths": 3,
+      "sqft": 3289,
+      "waterfront_type": "canal (50ft frontage, no fixed bridges, direct Biscayne Bay/ocean access)",
+      "days_on_market": 0,
+      "url": "https://www.realtor.com/realestateandhomes-detail/1161-Stillwater-Dr_Miami-Beach_FL_33141_M66001-46717",
+      "notes": "New construction, listed by Chad Carroll/Compass. 4BR/3BA, 3,289sf in the gated enclave of Biscayne Point. 50ft of waterfront, private dock, new boat lift, no fixed bridges \u2014 direct Biscayne Bay/ocean access. Modern design geared for entertaining.",
+      "date_added": "2026-12-01"
+    },
+    "109": {
+      "id": "109",
+      "address": "1110 NW North River Dr",
+      "neighborhood": "Spring Garden (Riverside), Miami",
+      "lat": 25.7893,
+      "lng": -80.2126,
+      "price_usd": 4995000,
+      "beds": 4,
+      "baths": 3,
+      "sqft": 2195,
+      "waterfront_type": "river (98ft Miami River frontage, private dock, boater's access)",
+      "days_on_market": 0,
+      "url": "https://www.redfin.com/neighborhood/549487/FL/Miami/Riverside/4-bedrooms",
+      "notes": "MLS listing in historic Spring Garden. Renovated 4BD/3BA on a deep 13,915sf lot with 98ft of Miami River frontage. Wood-beam ceilings, stone flooring, French doors to waterfront deck, large private dock \u2014 true boater's lifestyle, central/Riverside location.",
+      "date_added": "2026-12-01"
+    },
+    "110": {
+      "id": "110",
+      "address": "815 NE 76th St",
+      "neighborhood": "Belle Meade, Miami",
+      "lat": 25.8355,
+      "lng": -80.1888,
+      "price_usd": 6299000,
+      "beds": 4,
+      "baths": 3.5,
+      "sqft": 3309,
+      "waterfront_type": "canal (gated community, high-elevation waterfront lot, 0.3 acre)",
+      "days_on_market": 0,
+      "url": "https://www.redfin.com/FL/Miami/815-NE-76th-St-33138/home/42724081",
+      "notes": "MLS #A12103354 approx. Fully renovated waterfront residence in gated Belle Meade, completed 2020, on one of the neighborhood's highest-elevation lots (favorable flood certificate). All-new electrical/plumbing/structural, new roof, dual HVAC, tankless water heaters, buried FPL lines. 4BR/3.5BA, 3,309sf on a 0.3-acre lot.",
+      "date_added": "2026-12-01"
+    },
+    "111": {
+      "id": "111",
+      "address": "6435 SW 27th St",
+      "neighborhood": "Westchester/Olympia Heights area, Miami",
+      "lat": 25.7455,
+      "lng": -80.2789,
+      "price_usd": 2395000,
+      "beds": 4,
+      "baths": 4,
+      "sqft": 3216,
+      "waterfront_type": "canal",
+      "days_on_market": 0,
+      "url": "https://re4lty.com/homes/c637562a1c0a137cbf172d0d4b6cbf83",
+      "notes": "MLS #A12127531. Stunning modern 4BR/4BA residence built in 2019, 3,216sf, waterfront-tagged canal lot in SW Miami. Contemporary design, high ceilings. Listed by Met Real Estate Corp / Jessica Gonzalez.",
+      "date_added": "2026-12-01"
     }
   }
 }
