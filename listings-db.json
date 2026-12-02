@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-01T09:00:00Z",
+  "lastUpdated": "2026-12-02T09:00:00Z",
   "listings": {
     "107": {
       "id": "107",
@@ -1680,6 +1680,22 @@
       "url": "https://re4lty.com/homes/c637562a1c0a137cbf172d0d4b6cbf83",
       "notes": "MLS #A12127531. Stunning modern 4BR/4BA residence built in 2019, 3,216sf, waterfront-tagged canal lot in SW Miami. Contemporary design, high ceilings. Listed by Met Real Estate Corp / Jessica Gonzalez.",
       "date_added": "2026-12-01"
+    },
+    "112": {
+      "id": "112",
+      "address": "6200 Marlin Dr",
+      "neighborhood": "King's Bay Sub, Coral Gables",
+      "lat": 25.6177,
+      "lng": -80.3089,
+      "price_usd": 5400000,
+      "beds": 4,
+      "baths": 2.5,
+      "sqft": 2615,
+      "waterfront_type": "canal (100ft frontage, no bridges to bay, direct ocean access, Deering Bay Marina views)",
+      "days_on_market": 12,
+      "url": "https://www.compass.com/homedetails/6200-Marlin-Dr-Coral-Gables-FL-33158/1CINKE_pid/",
+      "notes": "MLS #A12124712. $5.4M ($2,065/sf interior). Custom-built 1989, 4BR/2.5BA, 2,615sf interior (3,709sf total) on 15,000sf corner lot in gated Kings Bay community. 100ft of protected waterfrontage overlooking Deering Bay Marina, direct ocean access, no bridges to the bay. 25ft fixed pier + 25ft floating dock, two 4,000lb davits. Next to Deering Bay/Arnold Palmer golf course. Listed Nov 20, 2026.",
+      "date_added": "2026-12-02"
     }
   }
 }
