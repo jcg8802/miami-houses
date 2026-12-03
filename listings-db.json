@@ -1,6 +1,22 @@
 {
-  "lastUpdated": "2026-12-02T09:00:00Z",
+  "lastUpdated": "2026-12-03T09:00:00Z",
   "listings": {
+    "113": {
+      "id": "113",
+      "address": "176 S Hibiscus Dr",
+      "neighborhood": "Hibiscus Island (Venetian Islands), Miami Beach",
+      "lat": 25.7865,
+      "lng": -80.1497,
+      "price_usd": 17999000,
+      "beds": 6,
+      "baths": 6.5,
+      "sqft": 6211,
+      "waterfront_type": "bay/ocean access (60ft frontage, private dock + boatlift, Hibiscus Island)",
+      "days_on_market": 332,
+      "url": "https://www.elliman.com/listing/176-s-hibiscus-dr-miami-beach-fl-33139/25476072",
+      "notes": "MLS #A11934934. $17.999M (slightly above JC's ~$15M target, flagged for quality/scarcity -- reduced from original $18.499M ask). 6BR/6.5BA, ~6,211sf, built 2002, <0.25-acre lot on prestigious Hibiscus Island. 60ft of prime waterfront with ocean access, private dock + boatlift, downtown Miami skyline views, built-in barbecue, pool, 2-car garage. Long DOM (332 days) with a sustained price cut -- negotiation room likely. Listed via Douglas Elliman/Luxe Properties.",
+      "date_added": "2026-12-03"
+    },
     "107": {
       "id": "107",
       "address": "710 S Shore Dr",
