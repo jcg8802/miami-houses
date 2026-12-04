@@ -1,6 +1,38 @@
 {
-  "lastUpdated": "2026-12-03T09:00:00Z",
+  "lastUpdated": "2026-12-04T09:00:00Z",
   "listings": {
+    "114": {
+      "id": "114",
+      "address": "1550 Bay Dr",
+      "neighborhood": "Isle of Normandy (Normandy Isles), Miami Beach",
+      "lat": 25.8498,
+      "lng": -80.1443,
+      "price_usd": 14999999,
+      "beds": 10,
+      "baths": 8.5,
+      "sqft": 7426,
+      "waterfront_type": "bay (77ft direct Biscayne Bay frontage, southern exposure)",
+      "days_on_market": 1,
+      "url": "https://www.barrons.com/real-estate/miami/11625370-1550-bay-dr-33141",
+      "notes": "MLS #A12126772. $14,999,999 ($2,020/sf). Rare large-format Normandy Isles waterfront residence -- 10BR/8 full+1 half BA, 7,426 sf, two-story, 77ft of Biscayne Bay frontage with southern exposure, ideally positioned between Miami Beach and the evolving North Bay Village corridor. Pool with cabana bath, updated kitchen with double ovens/stovetops/fridges/sinks, six-zone A/C, impact windows/shutters. Listed Dec 3, 2026 via One Sotheby's International Realty (Sarah Sheridan). Within JC's budget and bed count -- notable for bedroom count on the water in Miami Beach.",
+      "date_added": "2026-12-04"
+    },
+    "115": {
+      "id": "115",
+      "address": "2801 Flamingo Dr",
+      "neighborhood": "Nautilus/Mid-Beach, Miami Beach",
+      "lat": 25.823,
+      "lng": -80.137,
+      "price_usd": 16995000,
+      "beds": 9,
+      "baths": 8.5,
+      "sqft": 7081,
+      "waterfront_type": "canal (237ft frontage, private dockage, corner lot)",
+      "days_on_market": 385,
+      "url": "https://www.redfin.com/FL/Miami-Beach/2801-Flamingo-Dr-33140/home/42785876",
+      "notes": "MLS #A11913161. $16.995M (reduced from $18.9M original ask -- price cut ~10%; above JC's ~$15M target, flagged for scale/quality). Contemporary waterfront oasis on oversized 25,850sf corner lot with 237ft of waterfrontage and private dockage, moments from the beach/boardwalk. 9BR/8.5BA, 7,081 sf, built 2021. 150sf wine cellar, 47ft heated saltwater pool, summer kitchen, 2 primary suites, gym, Control 4 smart system. Listed by Jill Hertzberg, Coldwell Banker Realty. Long DOM (~385d since Nov 2025) with sustained price cuts -- negotiation room likely.",
+      "date_added": "2026-12-04"
+    },
     "113": {
       "id": "113",
       "address": "176 S Hibiscus Dr",
