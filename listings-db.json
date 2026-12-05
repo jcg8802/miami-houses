@@ -1,6 +1,22 @@
 {
-  "lastUpdated": "2026-12-04T09:00:00Z",
+  "lastUpdated": "2026-12-05T09:00:00Z",
   "listings": {
+    "116": {
+      "id": "116",
+      "address": "11701 W Biscayne Canal Rd",
+      "neighborhood": "Biscayne Park / North Miami area",
+      "lat": 25.8898,
+      "lng": -80.1937,
+      "price_usd": 5980000,
+      "beds": 4,
+      "baths": 5,
+      "sqft": 5219,
+      "waterfront_type": "canal (WF/Pool, no ocean access -- tranquil waterway, private dock)",
+      "days_on_market": 3,
+      "url": "https://www.floridaluxrealestate.com/property/11701-w-biscayne-canal-rd-miami-fl-33161-a12131320",
+      "notes": "MLS #A12131320. $5.98M. New-construction (2026) 2-story waterfront residence on a generous 15,200sf (0.35-acre) lot with 5,219sf of interior living space, 4BR each with en-suite bath + walk-in closet. Pool and private dock overlooking a tranquil canal; waterway does not connect to Biscayne Bay (no ocean access). Listed Dec 2, 2026.",
+      "date_added": "2026-12-05"
+    },
     "114": {
       "id": "114",
       "address": "1550 Bay Dr",
