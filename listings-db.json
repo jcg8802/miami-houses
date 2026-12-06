@@ -1,6 +1,38 @@
 {
-  "lastUpdated": "2026-12-05T09:00:00Z",
+  "lastUpdated": "2026-12-06T09:00:00Z",
   "listings": {
+    "118": {
+      "id": "118",
+      "address": "279 N Hibiscus Dr",
+      "neighborhood": "Hibiscus Island (Venetian Islands), Miami Beach",
+      "lat": 25.787,
+      "lng": -80.1503,
+      "price_usd": 19500000,
+      "beds": 5,
+      "baths": 5.5,
+      "sqft": 4100,
+      "waterfront_type": "bay (direct bayfront living, private dock for up to a 60ft yacht)",
+      "days_on_market": 2,
+      "url": "https://www.elliman.com/listing/279-n-hibiscus-dr-miami-beach-fl-33139/36546825",
+      "notes": "MLS #A12129050. $19.5M ($4,756/sf; above JC's ~$15M target, flagged for quality/scarcity -- renovated 2022). Exceptional waterfront residence on prestigious Hibiscus Island, 5BR/5.5BA, 4,100 sf light-filled interiors with 35ft skylight atrium, built 1978, 0.24-acre lot. Resort-style pool/spa/outdoor kitchen, direct bayfront living with dock for up to a 60ft yacht. CMB police guard service, tennis/pickleball/basketball, Fisher Island school bus service. Listed via Douglas Elliman (Jayne Silvers), fresh to market early Dec 2026.",
+      "date_added": "2026-12-06"
+    },
+    "117": {
+      "id": "117",
+      "address": "290 S Coconut Ln",
+      "neighborhood": "Palm Island (Venetian Islands), Miami Beach",
+      "lat": 25.7906,
+      "lng": -80.1518,
+      "price_usd": 22500000,
+      "beds": 4,
+      "baths": 5,
+      "sqft": 4880,
+      "waterfront_type": "bay (pre-construction, new seawall + private dock for 40ft vessel, direct ocean access)",
+      "days_on_market": 2,
+      "url": "https://pinkmiami.com/miami-beach-real-estate/290-s-coconut-ln",
+      "notes": "MLS #A12133474. $22.5M ($4,611/sf; well above JC's ~$15M target, flagged for scarcity/quality -- new-construction architectural trophy on guard-gated Palm Island). 4BR/5BA, ~4,880 sf planned A/C living, 7,000 sf lot, designed by Choeff Levy Fischman, anticipated move-in Feb/Mar 2027. Three-story modern estate, private elevator, rooftop entertainment level with unobstructed Downtown Miami skyline views, resort-style pool w/ integrated waterfall, custom entry water feature, new seawall and private dock for a 40ft vessel with direct ocean access. Listed Dec 4, 2026.",
+      "date_added": "2026-12-06"
+    },
     "116": {
       "id": "116",
       "address": "11701 W Biscayne Canal Rd",
