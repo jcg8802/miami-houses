@@ -1,6 +1,22 @@
 {
-  "lastUpdated": "2026-12-06T09:00:00Z",
+  "lastUpdated": "2026-12-07T09:00:00Z",
   "listings": {
+    "119": {
+      "id": "119",
+      "address": "769 NE 77th Terrace",
+      "neighborhood": "Belle Meade, Miami (Upper East Side)",
+      "lat": 25.8352,
+      "lng": -80.1894,
+      "price_usd": 8490000,
+      "beds": 5,
+      "baths": 5,
+      "sqft": 5661,
+      "waterfront_type": "canal (54ft waterfront, ocean access, no fixed bridges, private boat dock)",
+      "days_on_market": 4,
+      "url": "https://www.breakthrurealty.com/listings/769-ne-77th-terrace-miami-fl-33138-A12133212",
+      "notes": "MLS #A12133212. $8.49M ($1,500/sf). Belle Meade's newest masterpiece -- 2023-built waterfront home with 54 feet of water frontage, canal front with ocean access, private boat dock, wine cellar, movie theater, floating infinity pool, elevator. 5BR/5BA. Listed via Compass Florida, fresh to market early Dec 2026.",
+      "date_added": "2026-12-07"
+    },
     "118": {
       "id": "118",
       "address": "279 N Hibiscus Dr",
