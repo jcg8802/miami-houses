@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T09:00:00Z",
+  "lastUpdated": "2026-12-09T14:01:02Z",
   "listings": {
     "119": {
       "id": "119",
@@ -1808,6 +1808,22 @@
       "url": "https://www.compass.com/homedetails/6200-Marlin-Dr-Coral-Gables-FL-33158/1CINKE_pid/",
       "notes": "MLS #A12124712. $5.4M ($2,065/sf interior). Custom-built 1989, 4BR/2.5BA, 2,615sf interior (3,709sf total) on 15,000sf corner lot in gated Kings Bay community. 100ft of protected waterfrontage overlooking Deering Bay Marina, direct ocean access, no bridges to the bay. 25ft fixed pier + 25ft floating dock, two 4,000lb davits. Next to Deering Bay/Arnold Palmer golf course. Listed Nov 20, 2026.",
       "date_added": "2026-12-02"
+    },
+    "120": {
+      "id": "120",
+      "address": "7280 W Lago Dr",
+      "neighborhood": "Islands of Cocoplum, Coral Gables",
+      "lat": 25.7118,
+      "lng": -80.2515,
+      "price_usd": 9498000,
+      "beds": 4,
+      "baths": 4,
+      "sqft": 5661,
+      "waterfront_type": "canal (98ft mangrove-free waterfront on Lago Maggiore, updated dock 2017, guard-gated)",
+      "days_on_market": 1,
+      "url": "https://www.redfin.com/FL/Coral-Gables/7280-W-Lago-Dr-33143/home/42806295",
+      "notes": "Rare waterfront offering in guard-gated Islands of Cocoplum, Coral Gables. 98 feet of mangrove-free waterfrontage along Lago Maggiore with unobstructed water views. 0.33-acre lot, built 1983, 4BR/4BA, 5,661 sf. Opportunity to rebuild/remodel. Dock updated 2017. Fresh to market early Dec 2026.",
+      "date_added": "2026-12-09"
     }
   }
 }
