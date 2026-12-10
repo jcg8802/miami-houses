@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T14:01:02Z",
+  "lastUpdated": "2026-12-10T09:00:00Z",
   "listings": {
     "119": {
       "id": "119",
@@ -1824,6 +1824,22 @@
       "url": "https://www.redfin.com/FL/Coral-Gables/7280-W-Lago-Dr-33143/home/42806295",
       "notes": "Rare waterfront offering in guard-gated Islands of Cocoplum, Coral Gables. 98 feet of mangrove-free waterfrontage along Lago Maggiore with unobstructed water views. 0.33-acre lot, built 1983, 4BR/4BA, 5,661 sf. Opportunity to rebuild/remodel. Dock updated 2017. Fresh to market early Dec 2026.",
       "date_added": "2026-12-09"
+    },
+    "121": {
+      "id": "121",
+      "address": "960 Mariner Dr",
+      "neighborhood": "Mariner's Cove area, Key Biscayne",
+      "lat": 25.6895,
+      "lng": -80.1613,
+      "price_usd": 19450000,
+      "beds": 6,
+      "baths": 10,
+      "sqft": 7742,
+      "waterfront_type": "bay (107ft seawalled frontage, private dock, ski-boat crane, no fixed bridges to Biscayne Bay)",
+      "days_on_market": 2,
+      "url": "https://www.marketwatch.com/personal-finance/real-estate/listings/11537979-960-mariner-dr-33149",
+      "notes": "MLS #111973281. $19.45M (above JC's ~$15M target, flagged for quality/scarcity -- one of Key Biscayne's newest estates, completed late 2025). 6BR/8F+2H BA, 7,742 sf under air (~9,640 sf total) on 15,381 sf lot, 107ft seawalled frontage, private dock, ski-boat crane, no fixed bridges to Biscayne Bay. Private 4-person elevator to third-floor terrace with 360-degree bay/Downtown Miami skyline views. Listed via Corcoran Miami Beach, fresh to market early Dec 2026.",
+      "date_added": "2026-12-10"
     }
   }
 }
