@@ -1,6 +1,38 @@
 {
-  "lastUpdated": "2026-12-11T09:00:00Z",
+  "lastUpdated": "2026-12-12T09:00:00Z",
   "listings": {
+    "123": {
+      "id": "123",
+      "address": "701 86th St",
+      "neighborhood": "Biscayne Beach 2nd Addn, Miami Beach (North Beach)",
+      "lat": 25.849,
+      "lng": -80.1223,
+      "price_usd": 9900000,
+      "beds": 4,
+      "baths": 4.5,
+      "sqft": 3446,
+      "waterfront_type": "canal (50ft private dock, ultra-wide canal, no fixed bridges, direct ocean access)",
+      "days_on_market": 1,
+      "url": "https://bogatovrealty.com/miami/house/5257651/",
+      "notes": "MLS #A12136493. $9.9M ($2,873/sf). Completed 2025 modern waterfront retreat, 4BR/4.5BA plus office/flex room, 1-car garage. Pool, spa, lush landscaping, 50-ft private dock on ultra-wide canal with no fixed bridges and direct ocean access. Fresh to market Dec 10, 2026.",
+      "date_added": "2026-12-12"
+    },
+    "122": {
+      "id": "122",
+      "address": "3801 SW 132nd Ave",
+      "neighborhood": "J G Heads Farms, Westchester, Miami",
+      "lat": 25.7403,
+      "lng": -80.4128,
+      "price_usd": 2999999,
+      "beds": 4,
+      "baths": 3,
+      "sqft": 3443,
+      "waterfront_type": "canal (canal-front, 36,000 sf lot)",
+      "days_on_market": 3,
+      "url": "https://bogatovrealty.com/miami/house/5255948/",
+      "notes": "MLS #A12134915. $2.999M ($871/sf). Canal-front home built 1979 on impressive 36,000 sf lot, ~4,805 sf total living area including main residence (4BR/3BA). Room for pool, outdoor grill/patio. Fresh to market Dec 9, 2026 -- notable value entry point at this price in a waterfront market dominated by $8M+ listings.",
+      "date_added": "2026-12-12"
+    },
     "119": {
       "id": "119",
       "address": "769 NE 77th Terrace",
