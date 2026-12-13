@@ -1,6 +1,38 @@
 {
-  "lastUpdated": "2026-12-12T09:00:00Z",
+  "lastUpdated": "2026-12-13T09:00:00Z",
   "listings": {
+    "125": {
+      "id": "125",
+      "address": "550 Harbor Dr",
+      "neighborhood": "Harbor Drive (Tropical Isle Homes area), Key Biscayne",
+      "lat": 25.6925,
+      "lng": -80.1635,
+      "price_usd": 18450000,
+      "beds": 7,
+      "baths": 7,
+      "sqft": 6497,
+      "waterfront_type": "bay/lagoon (130ft seawall on oversized 23,000sf double lot, overlooking Manatee Lagoon off Hurricane Harbor)",
+      "days_on_market": 1,
+      "url": "https://miamiluxuryresidential.com/homes-for-sale-details/550-HARBOR-DR-KEY-BISCAYNE-FL-33149/A12111835/39/",
+      "notes": "MLS #A12111835. $18.45M (above JC's ~$15M target, flagged for scarcity -- rare double-lot waterfront sale). 7BR, ~6,497 sf, on a rare double lot (550 & 570 Harbor Dr combined) with 130ft of seawall on 23,000 sf total. Overlooks tranquil Manatee Lagoon off Hurricane Harbor, boater's paradise. Listed via Three Bridges Realty, open house held Dec 13, 2026.",
+      "date_added": "2026-12-13"
+    },
+    "124": {
+      "id": "124",
+      "address": "960 Mariner Dr",
+      "neighborhood": "Mariner's Cove, Key Biscayne",
+      "lat": 25.6945,
+      "lng": -80.1608,
+      "price_usd": 19450000,
+      "beds": 6,
+      "baths": 10,
+      "sqft": 7742,
+      "waterfront_type": "bay (107ft seawalled frontage, private dock, ski-boat crane, no fixed bridges to Biscayne Bay)",
+      "days_on_market": 1,
+      "url": "https://www.barrons.com/real-estate/listings/11537979-960-mariner-dr-33149",
+      "notes": "MLS #A11973281 (also listed as A12119438). $19.45M (above JC's ~$15M target, flagged for quality/scarcity -- turnkey new construction). One of Key Biscayne's newest estates, completed late 2025. 6BR/8 full+2 half BA, 7,742 sf under air (~9,640 sf total), 15,381 sf lot. 107ft of seawalled frontage, private dock, ski-boat crane, no fixed bridges to Biscayne Bay. Private elevator to third-floor terrace with 360-degree bay/Downtown Miami skyline views. Listed via The Corcoran Group, fresh to market Dec 11, 2026.",
+      "date_added": "2026-12-13"
+    },
     "123": {
       "id": "123",
       "address": "701 86th St",
