@@ -1,6 +1,38 @@
 {
-  "lastUpdated": "2026-12-13T09:00:00Z",
+  "lastUpdated": "2026-12-14T09:00:00Z",
   "listings": {
+    "127": {
+      "id": "127",
+      "address": "7430 Miami View Dr",
+      "neighborhood": "North Bay Island, North Bay Village",
+      "lat": 25.8525,
+      "lng": -80.155,
+      "price_usd": 8900000,
+      "beds": 4,
+      "baths": 4,
+      "sqft": 4162,
+      "waterfront_type": "bay (105ft waterfrontage, guard-gated North Bay Island, seawall + dock)",
+      "days_on_market": 3,
+      "url": "https://bogatovrealty.com/miami/house/5258047/",
+      "notes": "MLS #A12135724. $8.9M ($2,138/sf). Bayfront on exclusive guard-gated North Bay Island, unobstructed Miami skyline views. Oversized 12,075sf lot with 105ft waterfrontage. 4BR/4BA, 10ft ceilings, chef's kitchen, media room, pool/spa, newer seawall and dock. Listed Dec 11, 2026 via BHHS EWM Realty.",
+      "date_added": "2026-12-14"
+    },
+    "126": {
+      "id": "126",
+      "address": "6019 SW 35th St",
+      "neighborhood": "Red Bird (Central Miami Pt 1), Miami",
+      "lat": 25.7155,
+      "lng": -80.2855,
+      "price_usd": 3000000,
+      "beds": 4,
+      "baths": 3,
+      "sqft": 2985,
+      "waterfront_type": "canal (Coral Gables Waterway, fixed bridge, navigable)",
+      "days_on_market": 2,
+      "url": "https://bogatovrealty.com/miami/house/5253970/",
+      "notes": "MLS #A12133746. $3M. Fully renovated single-story block home on nearly 13,850sf lot along the Coral Gables Waterway in Miami's Red Bird neighborhood, blending classic charm with modern luxury. Listed Dec 7, 2026.",
+      "date_added": "2026-12-14"
+    },
     "125": {
       "id": "125",
       "address": "550 Harbor Dr",
