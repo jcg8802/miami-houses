@@ -1,6 +1,22 @@
 {
-  "lastUpdated": "2026-12-14T09:00:00Z",
+  "lastUpdated": "2026-12-15T09:00:00Z",
   "listings": {
+    "128": {
+      "id": "128",
+      "address": "255 Costanera Rd",
+      "neighborhood": "Islands of Cocoplum, Coral Gables",
+      "lat": 25.6975,
+      "lng": -80.2571,
+      "price_usd": 12950000,
+      "beds": 5,
+      "baths": 5,
+      "sqft": 5786,
+      "waterfront_type": "canal (private waterway with access to Biscayne Bay, no neighbor across canal)",
+      "days_on_market": 0,
+      "url": "https://www.compass.com/homedetails/255-Costanera-Rd-Coral-Gables-FL-33143/1CTFV3_pid/",
+      "notes": "Compass Coming Soon. $12.95M ($2,239/sf). Turnkey waterfront residence on a particularly private waterway with access to Biscayne Bay, in guard-gated Islands of Cocoplum. 5BR/5BA, 5,786 sf. Fully renovated kitchen/baths, new roof 2023, marble floors downstairs/hardwood upstairs, built-in bar, staff quarters with private bath, pool with built-in BBQ. No neighbor across the canal. Fresh to market Dec 14, 2026.",
+      "date_added": "2026-12-15"
+    },
     "127": {
       "id": "127",
       "address": "7430 Miami View Dr",
