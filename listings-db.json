@@ -1,6 +1,38 @@
 {
-  "lastUpdated": "2026-12-15T09:00:00Z",
+  "lastUpdated": "2026-12-16T09:00:00Z",
   "listings": {
+    "130": {
+      "id": "130",
+      "address": "7280 W Lago Drive",
+      "neighborhood": "Islands of Cocoplum, Coral Gables",
+      "lat": 25.7102,
+      "lng": -80.2505,
+      "price_usd": 9498000,
+      "beds": 4,
+      "baths": 4,
+      "sqft": 5661,
+      "waterfront_type": "canal (98ft mangrove-free frontage on Lago Maggiore, ocean access, updated dock)",
+      "days_on_market": 6,
+      "url": "https://www.nvrealtygroup.com/property/a12135024-7280-w-lago-drive-coral-gables-fl-33143/",
+      "notes": "MLS #A12135024. $9.498M ($1,678/sf). Rare mangrove-free waterfront offering in guard-gated Islands of Cocoplum on coveted Lago Maggiore -- 98ft of unobstructed water frontage, existing dock updated 2017, no mangroves (increasingly rare). 4BR/4BA, 5,661 sf, built 1983, 0.33-acre lot. Priced largely for remodel-or-rebuild opportunity. Guard-gated entrance, roaming patrol, tennis, gym, pickleball, basketball, heated lap pool ($100K mandatory HOA membership). Listed Dec 10, 2026 via Compass Florida.",
+      "date_added": "2026-12-16"
+    },
+    "129": {
+      "id": "129",
+      "address": "1161 Stillwater Dr",
+      "neighborhood": "Stillwater Island, Miami Beach",
+      "lat": 25.8695,
+      "lng": -80.1309,
+      "price_usd": 6995000,
+      "beds": 4,
+      "baths": 3,
+      "sqft": 3289,
+      "waterfront_type": "canal/bay (50ft frontage, Indian Creek open water, new seawall/dock/boat lift, no fixed bridges to Biscayne Bay)",
+      "days_on_market": 8,
+      "url": "https://www.compass.com/homedetails/1161-Stillwater-Dr-Miami-Beach-FL-33141/1CK6FO_pid/",
+      "notes": "MLS/Compass Coming Soon. $6.995M ($2,127/sf). New-construction (2026) waterfront home on gated Stillwater Island, facing open waters of Indian Creek with views across to the \\\"Billionaire Bunker\\\" estates. 4BR/3BA, 3,289 sf living (4,000+ sf total), 0.17-acre lot, raised above 2-car garage. 50ft of waterfront with new seawall, dock, and boat lift, no fixed bridges to Biscayne Bay. Listed Dec 8, 2026 via Compass (Caroline Puren).",
+      "date_added": "2026-12-16"
+    },
     "128": {
       "id": "128",
       "address": "255 Costanera Rd",
