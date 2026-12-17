@@ -1,6 +1,22 @@
 {
-  "lastUpdated": "2026-12-16T09:00:00Z",
+  "lastUpdated": "2026-12-17T09:00:00Z",
   "listings": {
+    "131": {
+      "id": "131",
+      "address": "3220 NE 165th St",
+      "neighborhood": "Eastern Shores, North Miami Beach",
+      "lat": 25.9325,
+      "lng": -80.142,
+      "price_usd": 7250000,
+      "beds": 4,
+      "baths": 5,
+      "sqft": 4257,
+      "waterfront_type": "intracoastal/ocean access (160ft frontage on two oversized deep-water lots, 140ft private dock, no fixed bridges to Haulover Inlet)",
+      "days_on_market": 45,
+      "url": "https://www.zillow.com/homedetails/3220-NE-165th-St-North-Miami-Beach-FL-33160/43988663_zpid/",
+      "notes": "MLS #A11922301. $7.25M. Yacht-ready waterfront estate on two oversized deep-water lots with 160ft of waterfrontage and a 140ft private dock w/ large boat hoist, room for floating docks/jet skis. Direct Intracoastal and ocean access with no fixed bridges to Haulover Inlet. One-story estate, 4+ bedrooms (flex for guest suites/office/gym/media room), soaring ceilings, resort-style pool, 4-car garage. 24-hour guard-gated waterfront community near Bal Harbour Shops/Aventura Mall.",
+      "date_added": "2026-12-17"
+    },
     "130": {
       "id": "130",
       "address": "7280 W Lago Drive",
