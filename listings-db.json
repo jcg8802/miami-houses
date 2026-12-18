@@ -1,6 +1,22 @@
 {
-  "lastUpdated": "2026-12-17T09:00:00Z",
+  "lastUpdated": "2026-12-18T09:00:00Z",
   "listings": {
+    "132": {
+      "id": "132",
+      "address": "2350 NE 195th St",
+      "neighborhood": "Enchanted Lake Sec 6, Miami (Aventura area)",
+      "lat": 25.955279,
+      "lng": -80.1437,
+      "price_usd": 1892000,
+      "beds": 5,
+      "baths": 3,
+      "sqft": 2492,
+      "waterfront_type": "canal/intracoastal (navigable canal to Enchanted Lake, jet-ski access to Intracoastal at favorable tide, no HOA)",
+      "days_on_market": 38,
+      "url": "https://www.remax.com/luxury/fl/miami/home-details/2350-ne-195th-st-miami-fl-33180/6605513471764844307/M00000170/A12121233",
+      "notes": "MLS #A12121233. $1.892M ($759/sf). Rarely available, fully renovated one-story waterfront retreat in gated Enchanted Lake, 5BR/3BA, 2,492 sf, 0.21-acre (8,970 sf) lot, built 1964. Three full cabana baths open directly to pool deck. Heated saltwater pool, new 2025 roof, hurricane-impact windows/doors, new AC/plumbing. Navigable canal to Enchanted Lake with jet-ski access to the Intracoastal at favorable tide. No HOA. Walk to schools/parks, minutes to Aventura Mall/I-95/beaches. Listed via One Sotheby's International Realty (Patricia Genis). Notable entry-level price point for canal-to-Intracoastal access near Aventura.",
+      "date_added": "2026-12-18"
+    },
     "131": {
       "id": "131",
       "address": "3220 NE 165th St",
