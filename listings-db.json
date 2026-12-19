@@ -1,6 +1,38 @@
 {
-  "lastUpdated": "2026-12-18T09:00:00Z",
+  "lastUpdated": "2026-12-19T09:00:00Z",
   "listings": {
+    "134": {
+      "id": "134",
+      "address": "305 N Hibiscus Dr",
+      "neighborhood": "Hibiscus Island (Venetian Islands), Miami Beach",
+      "lat": 25.7868,
+      "lng": -80.1497,
+      "price_usd": 14250000,
+      "beds": 5,
+      "baths": 5.5,
+      "sqft": 5124,
+      "waterfront_type": "bay (wide-bay Biscayne Bay views, platform dock w/ boat lift, guard-gated Hibiscus Island)",
+      "days_on_market": 2,
+      "url": "https://bogatovrealty.com/miami/house/5255616/",
+      "notes": "MLS #A12135364. $14.25M ($2,781/sf). Mediterranean waterfront home on guard-gated Hibiscus Island with coveted wide-bay Biscayne Bay views, ivy-draped curb appeal. 5BR/5.5BA, 5,124 sf, built 1996, 10,260 sf lot. Marble floors, rich wood millwork, formal dining, integrated bar, bayfront breakfast nook. Primary suite with private bay-view terrace. Pool, covered lounging/dining, platform dock w/ boat lift, 2-car garage. Listed Dec 8, 2026 via Douglas Elliman (Dina Goldentayer).",
+      "date_added": "2026-12-19"
+    },
+    "133": {
+      "id": "133",
+      "address": "441 E Dilido Dr",
+      "neighborhood": "Di Lido Island (Venetian Islands), Miami Beach",
+      "lat": 25.7912,
+      "lng": -80.1476,
+      "price_usd": 11500000,
+      "beds": 4,
+      "baths": 3.5,
+      "sqft": 3020,
+      "waterfront_type": "bay (bayfront vistas, updated 450sf private dock w/ new 60ft seawall)",
+      "days_on_market": 3,
+      "url": "https://www.zillow.com/homedetails/441-E-Di-Lido-Dr-Miami-Beach-FL-33139/43895160_zpid/",
+      "notes": "MLS #A12137330. $11.5M ($3,808/sf). Single-story tropical-modern villa on Di Lido Island (between Venetian Islands and South Beach), bayfront vistas, 4BR/3.5BA, 3,020 sf, built 1968, 10,500 sf lot. Loft-like acid-washed concrete ceilings, floor-to-ceiling glass, dark-bottom lagoon pool, 2,000+ sf garden leading to updated 450sf private dock with new 60ft seawall. Service quarters, 1-car garage, generator. Listed Dec 11, 2026 via Luxe Living Realty (Dora Puig).",
+      "date_added": "2026-12-19"
+    },
     "132": {
       "id": "132",
       "address": "2350 NE 195th St",
