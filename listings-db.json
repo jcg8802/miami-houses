@@ -1,6 +1,22 @@
 {
-  "lastUpdated": "2026-12-19T09:00:00Z",
+  "lastUpdated": "2026-12-20T09:00:00Z",
   "listings": {
+    "135": {
+      "id": "135",
+      "address": "550 S Shore Dr",
+      "neighborhood": "Isle of Normandy (Normandy Shores), Miami Beach",
+      "lat": 25.849,
+      "lng": -80.1404,
+      "price_usd": 6295000,
+      "beds": 4,
+      "baths": 4.5,
+      "sqft": 3206,
+      "waterfront_type": "canal (70ft private boat dock, direct ocean access, vacant/move-in ready)",
+      "days_on_market": 0,
+      "url": "https://www.zillow.com/homedetails/550-S-Shore-Dr-Miami-Beach-FL-33141/43877069_zpid/",
+      "notes": "MLS #A12007341. $6.295M ($1,964/sf). Completely redesigned modern waterfront home in Normandy Shores, 4BR/4.5BA, 3,206 sf, 0.25-acre (10,872 sf) lot, built 2025. Floor-to-ceiling glass, designer kitchen, refined finishes throughout. Expansive backyard with pool, tropical landscaping, 70ft boat dock offering direct ocean access. Property is vacant and move-in ready. Listed via La Playa Properties Group.",
+      "date_added": "2026-12-20"
+    },
     "134": {
       "id": "134",
       "address": "305 N Hibiscus Dr",
