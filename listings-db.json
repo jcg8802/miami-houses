@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-22T09:00:00Z",
+  "lastUpdated": "2026-12-23T09:00:00Z",
   "listings": {
     "138": {
       "id": "138",
@@ -2112,6 +2112,38 @@
       "url": "https://www.marketwatch.com/personal-finance/real-estate/listings/11537979-960-mariner-dr-33149",
       "notes": "MLS #111973281. $19.45M (above JC's ~$15M target, flagged for quality/scarcity -- one of Key Biscayne's newest estates, completed late 2025). 6BR/8F+2H BA, 7,742 sf under air (~9,640 sf total) on 15,381 sf lot, 107ft seawalled frontage, private dock, ski-boat crane, no fixed bridges to Biscayne Bay. Private 4-person elevator to third-floor terrace with 360-degree bay/Downtown Miami skyline views. Listed via Corcoran Miami Beach, fresh to market early Dec 2026.",
       "date_added": "2026-12-10"
+    },
+    "139": {
+      "id": "139",
+      "address": "1216 Alfonso Ave",
+      "neighborhood": "Coral Gables Riviera, Coral Gables",
+      "lat": 25.7212,
+      "lng": -80.2695,
+      "price_usd": 23000000,
+      "beds": 5,
+      "baths": 7,
+      "sqft": 7935,
+      "waterfront_type": "canal (new seawall, private dock + boat slip, direct canal access)",
+      "days_on_market": 19,
+      "url": "https://www.century21.com/homes/detail/fl/coral-gables/1216-alfonso-ave/lid-P00800000HLQW42YxMA5Iim1eqXINeCkYuCRsd1t",
+      "notes": "MLS #A12122215. $23M (above JC's ~$15M target by ~53%, flagged for scarcity -- new-construction trophy estate). 5BR/6.5BA, 7,935 sf on a 22,800 sf lot in prestigious guard-adjacent Coral Gables Riviera, designed by Gabriel Lopez Architect. New seawall, private dock and boat slip with direct canal access; also has gym, wine cellar, private office, guest suite. Estimated completion Feb 2027. Listed via Compass Florida, LLC on Dec 4, 2026.",
+      "date_added": "2026-12-23"
+    },
+    "140": {
+      "id": "140",
+      "address": "1080 Mariner Dr",
+      "neighborhood": "Mariner's Cove, Key Biscayne",
+      "lat": 25.6946,
+      "lng": -80.1609,
+      "price_usd": 19750000,
+      "beds": 6,
+      "baths": 7,
+      "sqft": 6468,
+      "waterfront_type": "bay (seawalled frontage, no fixed bridges to Biscayne Bay)",
+      "days_on_market": 0,
+      "url": "https://www.trulia.com/home/260-cape-florida-dr-key-biscayne-fl-33149-66173416",
+      "notes": "$19.75M (above JC's ~$15M target by ~32%, flagged for scarcity -- same Mariner's Cove enclave as #124/121 at 960 Mariner Dr). 6BR/6.5BA, 6,468 sf. Listed via One Sotheby's International Realty. Adds to a small cluster of new-construction trophy homes currently for sale on Mariner Dr.",
+      "date_added": "2026-12-23"
     }
   }
 }
