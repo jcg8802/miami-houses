@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-23T09:00:00Z",
+  "lastUpdated": "2026-12-24T09:00:00Z",
   "listings": {
     "138": {
       "id": "138",
@@ -2144,6 +2144,22 @@
       "url": "https://www.trulia.com/home/260-cape-florida-dr-key-biscayne-fl-33149-66173416",
       "notes": "$19.75M (above JC's ~$15M target by ~32%, flagged for scarcity -- same Mariner's Cove enclave as #124/121 at 960 Mariner Dr). 6BR/6.5BA, 6,468 sf. Listed via One Sotheby's International Realty. Adds to a small cluster of new-construction trophy homes currently for sale on Mariner Dr.",
       "date_added": "2026-12-23"
+    },
+    "141": {
+      "id": "141",
+      "address": "520 S Mashta Dr",
+      "neighborhood": "Mashta Island, Key Biscayne",
+      "lat": 25.6878,
+      "lng": -80.1665,
+      "price_usd": 18500000,
+      "beds": 5,
+      "baths": 4,
+      "sqft": 0,
+      "waterfront_type": "bay (138ft frontage on 22,140sf lot, open-water views, Mashta Island enclave)",
+      "days_on_market": 133,
+      "url": "https://www.coldwellbankerhomes.com/fl/key-biscayne/520-s-mashta-dr/pid_73114009/",
+      "notes": "MLS #A12071221. $18.5M (reduced 7% from $19.9M on 10/23/2026; above JC's ~$15M target by ~23%, flagged for scarcity -- one of the largest residential lots on Mashta Island). 5BR/4BA on an extraordinary 22,140sf lot with 138ft of pristine water frontage and sweeping open-water views. Rare opportunity to build a landmark waterfront estate in Key Biscayne's exclusive Mashta Island enclave (same enclave as #137, 631 N Mashta Drive, already tracked). Listed Aug 12, 2026 via Coldwell Banker Realty (Maureen Jauregui), long DOM (133d) with a recent price cut -- negotiation room likely.",
+      "date_added": "2026-12-24"
     }
   }
 }
