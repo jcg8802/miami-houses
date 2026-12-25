@@ -1,6 +1,38 @@
 {
-  "lastUpdated": "2026-12-24T09:00:00Z",
+  "lastUpdated": "2026-12-25T09:00:00Z",
   "listings": {
+    "140": {
+      "id": "140",
+      "address": "1216 Alfonso Ave",
+      "neighborhood": "Riviera, Coral Gables",
+      "lat": 25.7212,
+      "lng": -80.2845,
+      "price_usd": 23000000,
+      "beds": 5,
+      "baths": 6.5,
+      "sqft": 7935,
+      "waterfront_type": "canal (new seawall, private dock + boat slip, direct canal access)",
+      "days_on_market": 22,
+      "url": "https://palmandparcel.com/homes/coral-gables/1216-alfonso-ave/",
+      "notes": "$23M ($2,899/sf; above JC's ~$15M target by ~53%, flagged for scarcity/quality). New-construction waterfront estate in Coral Gables Riviera, designed by Gabriel Lopez Architect, 22,800 sf lot. 5BR/6.5BA, 7,935 sf, two-story, soaring ceilings, floating concrete staircase, chef's kitchen, wine cellar, gym, private office + guest suite. Pool terrace with cabana, new seawall, private dock + boat slip with direct canal access. Estimated completion Feb 2027. Listed Dec 3, 2026 via Compass Florida.",
+      "date_added": "2026-12-25"
+    },
+    "139": {
+      "id": "139",
+      "address": "7230 E Lago Dr",
+      "neighborhood": "Islands of Cocoplum, Coral Gables",
+      "lat": 25.7118,
+      "lng": -80.2498,
+      "price_usd": 14200000,
+      "beds": 5,
+      "baths": 6,
+      "sqft": 5317,
+      "waterfront_type": "canal (private waterfront lot, Lago Maggiore waterway)",
+      "days_on_market": 66,
+      "url": "https://palmandparcel.com/homes/coral-gables/7230-e-lago-dr/",
+      "notes": "$14.2M ($2,672/sf), price cut Dec 16 (from original ask, now within JC's ~$15M budget). Completely renovated waterfront residence in guard-gated Islands of Cocoplum, 5BR/6BA, 5,317 sf, built 1983, 15,000 sf lot, 2-car garage. Private pool overlooking canal. Listed Oct 20, 2026 via Clarte Realty; sole price reduction brought it into JC's target range.",
+      "date_added": "2026-12-25"
+    },
     "138": {
       "id": "138",
       "address": "1431 W 22nd Street",
