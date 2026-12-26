@@ -1,6 +1,22 @@
 {
-  "lastUpdated": "2026-12-25T09:00:00Z",
+  "lastUpdated": "2026-12-26T09:00:00Z",
   "listings": {
+    "142": {
+      "id": "142",
+      "address": "3401 NE 170th St",
+      "neighborhood": "Eastern Shores, North Miami Beach",
+      "lat": 25.9323,
+      "lng": -80.1407,
+      "price_usd": 6950000,
+      "beds": 6,
+      "baths": 7,
+      "sqft": 6049,
+      "waterfront_type": "canal (private dock, no fixed bridges, direct ocean access via Haulover Inlet)",
+      "days_on_market": 11,
+      "url": "https://www.coldwellbankerhomes.com/fl/north-miami-beach/3401-ne-170th-st/pid_75118456/",
+      "notes": "MLS #A12138848. $6.95M (~$1,149/sf). Completely renovated 2003-built two-story waterfront estate in guard-gated Eastern Shores. 6BR/6.5BA (7 total baths), 6,049 sf, 9,350 sf lot. Private dock with room for an 85-foot yacht, seawall, no fixed bridges, open water to the Atlantic via Haulover Inlet minutes away. 2026 taxes $68,497. Listed Dec 15, 2026 via Cervera Real Estate.",
+      "date_added": "2026-12-26"
+    },
     "140": {
       "id": "140",
       "address": "1216 Alfonso Ave",
