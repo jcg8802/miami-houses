@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27T14:02:08Z",
+  "lastUpdated": "2026-12-28T14:00:00Z",
   "listings": {
     "142": {
       "id": "142",
@@ -2208,6 +2208,70 @@
       "url": "https://donofriorealty.com/property/1192797592/",
       "notes": "MLS #A12094090. $2.25M (~$613/sf). Fully renovated 4BR/3BA canalfront home in Highland Lakes, 3,670 sf, built 1971, oversized lot with 2-car garage. New roof, whole-house generator, hurricane impact windows/doors, new AC, new pool + pool heater + deck, new kitchen. Move-in ready. Entry-level canal-waterfront price point relative to budget range.",
       "date_added": "2026-12-27"
+    },
+    "145": {
+      "id": "145",
+      "address": "8001 SW 140th Terrace",
+      "neighborhood": "North Palmetto Bay, Palmetto Bay",
+      "lat": 25.622,
+      "lng": -80.33,
+      "price_usd": 2495000,
+      "beds": 4,
+      "baths": 4,
+      "sqft": 0,
+      "waterfront_type": "canal (144ft frontage, canal-front, no HOA)",
+      "days_on_market": 15,
+      "url": "https://www.homes.com/property/8001-sw-140th-terrace-palmetto-bay-fl/m8n1cvq7l89k4/",
+      "notes": "Completely renovated (2026) single-story 4BR/4BA canal-front residence on an 18,498 sf lot in North Palmetto Bay, 144ft of waterfront, no HOA. Listed Dec 13, 2026 via Compass Florida (Daniel Hernandez). Notable entry-level price point for canal-front waterfront south of the Gables/Pinecrest corridor.",
+      "date_added": "2026-12-28"
+    },
+    "146": {
+      "id": "146",
+      "address": "7725 NE 8th Ave",
+      "neighborhood": "Belle Meade, Miami (Upper Eastside)",
+      "lat": 25.835,
+      "lng": -80.189,
+      "price_usd": 10000000,
+      "beds": 5,
+      "baths": 5.5,
+      "sqft": 4504,
+      "waterfront_type": "canal (50ft frontage, neighborhood's widest canal frontage, no fixed bridges, ocean access)",
+      "days_on_market": 193,
+      "url": "https://www.zillow.com/homedetails/7725-NE-8th-Ave-Miami-FL-33138/43827664_zpid/",
+      "notes": "MLS #A12039324. $10M ($2,220/sf). 'Casa Vista' -- first release in the Marea Collection, four architecturally distinct new-construction waterfront residences by Sunland Group in guard-gated Belle Meade, featured in Forbes. 5BR/5.5BA, 4,504 sf, built 2026, 7,200 sf lot, positioned on the neighborhood's widest canal frontage with no fixed bridges and ocean access. Floor-to-ceiling glass, Italian kitchen/closets, wine cellar, elevator, rooftop deck, dock for private boat. Not previously tracked (listed since mid-2026, long DOM).",
+      "date_added": "2026-12-28"
+    },
+    "147": {
+      "id": "147",
+      "address": "4800 Bay Point Rd",
+      "neighborhood": "Bay Point, Miami (Upper Eastside)",
+      "lat": 25.826,
+      "lng": -80.191,
+      "price_usd": 7500000,
+      "beds": 4,
+      "baths": 5,
+      "sqft": 3180,
+      "waterfront_type": "intracoastal (guard-gated Bay Point enclave, directly on the Intracoastal Waterway)",
+      "days_on_market": 0,
+      "url": "https://www.trulia.com/home/4800-bay-point-rd-miami-fl-43830031",
+      "notes": "$7.5M. 4BR/3F+2H BA, 3,180 sf, 0.43-acre lot, built 1972, pool, fruit trees, in guard-gated Bay Point directly on the Intracoastal. Listed via Coldwell Banker Realty. Not previously tracked (new address in an enclave already represented by #93/#79).",
+      "date_added": "2026-12-28"
+    },
+    "148": {
+      "id": "148",
+      "address": "520 Bay Point Rd",
+      "neighborhood": "Bay Point, Miami (Upper Eastside)",
+      "lat": 25.8265,
+      "lng": -80.1905,
+      "price_usd": 4600000,
+      "beds": 4,
+      "baths": 3,
+      "sqft": 2171,
+      "waterfront_type": "intracoastal (guard-gated Bay Point enclave, spa-like finishes)",
+      "days_on_market": 0,
+      "url": "https://www.realtor.com/realestateandhomes-detail/520-Bay-Point-Rd_Miami_FL_33137",
+      "notes": "~$4.6M (sources show $4.5M-$4.8M, verify current ask). 4BR/3BA, 2,171 sf, 0.38-acre lot, in guard-gated Bay Point on the Intracoastal. Listed via Miami Portfolio Collection. Lowest-priced currently active Bay Point waterfront listing tracked.",
+      "date_added": "2026-12-28"
     }
   }
 }
