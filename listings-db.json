@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-28T14:00:00Z",
+  "lastUpdated": "2026-12-29T09:00:00Z",
   "listings": {
     "142": {
       "id": "142",
@@ -2272,6 +2272,22 @@
       "url": "https://www.realtor.com/realestateandhomes-detail/520-Bay-Point-Rd_Miami_FL_33137",
       "notes": "~$4.6M (sources show $4.5M-$4.8M, verify current ask). 4BR/3BA, 2,171 sf, 0.38-acre lot, in guard-gated Bay Point on the Intracoastal. Listed via Miami Portfolio Collection. Lowest-priced currently active Bay Point waterfront listing tracked.",
       "date_added": "2026-12-28"
+    },
+    "149": {
+      "id": "149",
+      "address": "701 86th St",
+      "neighborhood": "Biscayne Point, Miami Beach",
+      "lat": 25.8548,
+      "lng": -80.1352,
+      "price_usd": 9900000,
+      "beds": 4,
+      "baths": 4.5,
+      "sqft": 3446,
+      "waterfront_type": "canal (new seawall, private 50-ft dock + boat lift, no fixed bridges, direct ocean access)",
+      "days_on_market": 19,
+      "url": "https://www.redfin.com/FL/Miami-Beach/701-86th-St-33141/home/42775987",
+      "notes": "MLS #A12136493. $9.9M (~$2,873/sf). Completed 2025 new-construction modern waterfront retreat in guard-gated Biscayne Point. 4BR/4.5BA, 3,446 sf. European oak floors, Australian walnut cabinetry, rooftop deck with 360-degree views, pool/spa, 1-car garage plus office/flex room. 50-ft private dock on ultra-wide canal, no fixed bridges, direct ocean access. Less than half a mile from the beach. Listed Dec 10, 2026.",
+      "date_added": "2026-12-29"
     }
   }
 }
