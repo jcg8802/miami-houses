@@ -1,6 +1,38 @@
 {
-  "lastUpdated": "2026-12-29T09:00:00Z",
+  "lastUpdated": "2026-12-30T09:00:00Z",
   "listings": {
+    "144": {
+      "id": "144",
+      "address": "7230 E Lago Dr",
+      "neighborhood": "Islands of Cocoplum (Sec 2 Plat B), Coral Gables",
+      "lat": 25.7108,
+      "lng": -80.2502,
+      "price_usd": 14200000,
+      "beds": 5,
+      "baths": 4,
+      "sqft": 5317,
+      "waterfront_type": "canal (guard-gated Islands of Cocoplum, 15,000sf waterfront lot)",
+      "days_on_market": 0,
+      "url": "https://www.century21.com/homes/detail/fl/coral-gables/7230-e-lago-dr/lid-P00800000HJ8nJeayIiPrGEe23Jy8E1NxcgunFie",
+      "notes": "MLS #A12109503. $14.2M ($3,168/sf). Completely renovated waterfront residence in guard-gated Islands of Cocoplum, 5BR/4BA (6 full baths per some sources), 5,317 sf, built 1983, 0.34-acre (15,000sf) waterfront lot. Private pool, 2-car garage, 2025 taxes $80,653. Listed via Clarte Realty (Ximena Penuela). Same Cocoplum enclave as DB's other Lago Dr/Costanera entries.",
+      "date_added": "2026-12-30"
+    },
+    "143": {
+      "id": "143",
+      "address": "7910 Hawthorne Ave",
+      "neighborhood": "Biscayne Point, Miami Beach",
+      "lat": 25.8605,
+      "lng": -80.1348,
+      "price_usd": 3300000,
+      "beds": 4,
+      "baths": 3,
+      "sqft": 2151,
+      "waterfront_type": "canal (60ft frontage, no fixed bridges, 12,000lb boat lift + 2 jet-ski lifts)",
+      "days_on_market": 1,
+      "url": "https://www.redfin.com/FL/Miami-Beach/7910-Hawthorne-Ave-33141/home/42775664",
+      "notes": "MLS #A12118396. $3.3M ($1,534/sf). Fully renovated, furnished single-story 4BR home in guard-gated Biscayne Point, 2,151 sf, built 1949, 9,000 sf lot. 60ft of waterfrontage, no fixed bridges, 12,000lb boat lift plus two jet-ski lifts. Pool, jacuzzi, two covered outdoor entertaining areas, new roof 2024. Seller financing available. Entry-level price point for Biscayne Point waterfront (vs #87 nearby at $2.799M, now higher).",
+      "date_added": "2026-12-30"
+    },
     "142": {
       "id": "142",
       "address": "3401 NE 170th St",
