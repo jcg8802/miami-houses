@@ -1,6 +1,38 @@
 {
-  "lastUpdated": "2026-12-31T09:00:00Z",
+  "lastUpdated": "2027-01-01T09:00:00Z",
   "listings": {
+    "146": {
+      "id": "146",
+      "address": "1141 N Biscayne Point Rd",
+      "neighborhood": "Biscayne Point, Miami Beach",
+      "lat": 25.8608,
+      "lng": -80.1368,
+      "price_usd": 14900000,
+      "beds": 4,
+      "baths": 4.5,
+      "sqft": 4299,
+      "waterfront_type": "bay (107ft open Biscayne Bay frontage, new seawall + dock, cul-de-sac)",
+      "days_on_market": 0,
+      "url": "https://www.elliman.com/listing/1141-n-biscayne-point-rd-miami-beach-fl-33141/32966991",
+      "notes": "MLS #A12052876. \"Glasshouse\" -- $14.9M ($3,466/sf). Newly completed (2026) custom bayfront residence in gated cul-de-sac of Biscayne Point, designed by Kobi Karp, built by Cetoute Design Group. 4BR/4.5BA, 4,299 sf, 0.23-acre lot. Italkraft kitchen w/ Brazilian marble + Gaggenau appliances, bayfront primary suite w/ sunset terrace, glass-enclosed office, 107ft of open bay frontage with new seawall and dock, cabana bath, summer kitchen, saltwater pool/spa, rooftop terrace with 360-degree views, elevator, 2-car garage, generator. Listed via Douglas Elliman (Dina Goldentayer). Turnkey finished product near JC's ~$15M target with direct open-bay frontage.",
+      "date_added": "2027-01-01"
+    },
+    "145": {
+      "id": "145",
+      "address": "795 NE 77th Terrace",
+      "neighborhood": "Belle Meade, Miami (Upper East Side)",
+      "lat": 25.8352,
+      "lng": -80.1893,
+      "price_usd": 9500000,
+      "beds": 5,
+      "baths": 6,
+      "sqft": 4833,
+      "waterfront_type": "canal (50ft frontage, part of Compass's 'Waterfront Collection')",
+      "days_on_market": 0,
+      "url": "https://www.compass.com/homedetails/795-NE-77th-Ter-Miami-FL-33138/1CJKAT_pid/",
+      "notes": "Compass Coming Soon. $9.5M ($1,966/sf). New-construction waterfront home in Belle Meade (expected delivery Q1 2027), 0.17-acre lot, 4 covered parking spaces. 50ft of water frontage, backlit stone staircase, glass wine room, chef's kitchen with waterfall marble island, great room opening fully to terrace. Primary suite with wet bar, balcony over the water, plus two more en-suite bedrooms (5BR/6BA total). Infinity pool, covered outdoor kitchen, rooftop wellness deck (cold plunge, dry/wet sauna). Same Belle Meade corridor as tracker's existing #119 (769 NE 77th Ter) and #57 (745 NE 77th St).",
+      "date_added": "2027-01-01"
+    },
     "144": {
       "id": "144",
       "address": "2215 NE 204th Street",
